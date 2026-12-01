@@ -1,0 +1,4 @@
+description: WPA/WPA2/IEEE 802.1X supplicant
+homepage: https://w1.fi/wpa_supplicant/
+license: BSD-3-Clause
+maintainer: Atarwn Gard <atarwn@qwaderton.org>

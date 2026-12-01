@@ -1,0 +1,3 @@
+# config file for wpa_supplicant service
+
+#IFACE=wlan0

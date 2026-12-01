@@ -1,0 +1,6 @@
+e5506661bf991509259d02c348e99c8cb129f640217502a5034afe8b  cargo-1.99.0-x86_64-unknown-linux-musl.tar.xz
+d46e26ad6e16ca871e5e6027d060c85643c2a628adcc1bb93b842da4  fix-linux_musl_base.patch
+d515e904ce4e9668be6d7a26be376ea6ae5d29d08feac0b4a13f5170  libressl.patch
+d1e39a8147359d28c05a1aca236be2aa28edc446e33a119c820c64c3  rust-std-1.99.0-x86_64-unknown-linux-musl.tar.xz
+fe8632e7213fdf45d63988cd794363ac348da4cf1d7a387bb4b452bc  rustc-1.100.0-src.tar.xz
+96a11a681984c28cefa2448874683782c2f3fa50ccbe3979c6288c11  rustc-1.99.0-x86_64-unknown-linux-musl.tar.xz

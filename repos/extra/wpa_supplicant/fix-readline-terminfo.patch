@@ -1,0 +1,11 @@
+--- a/wpa_supplicant/Makefile
++++ b/wpa_supplicant/Makefile
+@@ -1745,7 +1745,7 @@ LIBS += $(DBUS_LIBS)
+
+ ifdef CONFIG_READLINE
+ OBJS_c += ../src/utils/edit_readline.o
+-LIBS_c += -lreadline -lncurses
++LIBS_c += -lreadline -lcurses -lterminfo
+ else
+ ifdef CONFIG_WPA_CLI_EDIT
+ OBJS_c += ../src/utils/edit.o

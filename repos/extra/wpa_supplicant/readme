@@ -1,0 +1,19 @@
+usage
+=====
+
+add a network to /etc/wpa_supplicant.conf (append, so the existing
+ctrl_interface lines are kept):
+
+  wpa_passphrase "SSID" "PASSWORD" >> /etc/wpa_supplicant.conf
+
+enable the service:
+
+  ln -s /etc/sv/wpa_supplicant /var/service
+
+the service uses the first wireless interface unless IFACE is set in
+/etc/sv/wpa_supplicant/conf. wpa_supplicant does not assign an ip
+address, also enable a dhcp client such as udhcpc:
+
+  ln -s /etc/sv/udhcpc /var/service
+
+members of 'wheel' can use wpa_cli to scan and add networks.
