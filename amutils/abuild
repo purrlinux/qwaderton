@@ -2,3 +2,7 @@ name=amutils
 version=0.2
 release=1
 source="${name}-${version}.tar.gz::https://github.com/purrlinux/${name}/archive/refs/tags/${version}.tar.gz"
+
+build() {
+    DESTDIR=$PKG make install
+}

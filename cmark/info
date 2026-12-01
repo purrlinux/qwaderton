@@ -1,0 +1,4 @@
+description: CommonMark Markdown parser in C
+homepage: https://github.com/commonmark/cmark
+license: BSD-2-Clause
+maintainer: Atarwn Gard <atarwn@qwaderton.org>
