@@ -1,0 +1,4 @@
+name=cmark
+version=0.31.2
+release=1
+source="https://github.com/commonmark/${name}/archive/${version}/${name}-${version}.tar.gz"
