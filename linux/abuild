@@ -1,10 +1,14 @@
 name=linux
-version=7.3.6
+version=7.3.8
 release=2
 safely_rebuildable=1
 source="https://cdn.kernel.org/pub/$name/kernel/v${version%%.*}.x/$name-$version.tar.xz
 	dotconfig
-	andes_export_filldir_readdir.patch"
+	andes_export_filldir_readdir.patch
+	fix-ccache.patch
+	fix-musl-btf-ids.patch
+	fix-musl-objtool.patch
+	fixdep-largefile.patch"
 
 # use ccache when available
 kmake() {

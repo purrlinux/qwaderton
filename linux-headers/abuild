@@ -1,5 +1,5 @@
 name=linux-headers
-version=7.3.6
+version=7.3.8
 release=1
 source="https://cdn.kernel.org/pub/${name%-headers}/kernel/v${version%%.*}.x/${name%-headers}-$version.tar.xz"
 
