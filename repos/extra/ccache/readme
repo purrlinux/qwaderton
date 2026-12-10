@@ -1,0 +1,9 @@
+usage
+=====
+
+compiler wrappers are installed in /usr/lib/ccache. put it first in
+PATH to use ccache, e.g. in /etc/profile.d/ccache.sh:
+
+  export PATH=/usr/lib/ccache:$PATH
+
+check hit rate with 'ccache -s'.
