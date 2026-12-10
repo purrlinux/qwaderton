@@ -1,18 +1,13 @@
-```
-                    
-           mmmm     Qwaderton Linux
-           ""##     An Alice-based Linux distribution
-  m###m##    ##     for servers and experimentation.
- ##"  "##    ##     
- ##    ##    ##     A minimal, independent system
- "##mm###    ##mmm  built around simplicity and control.
-   """ ##     """"  
-       ##           If you find the project useful,
-                    consider supporting its upstream development.
-```
+# Purr<span class="accent">Linux</span>
 
-> https://alicelinux.org/donate.html
-                    
+<pre><code class=accent>             
+  ██████▄▄   
+  ██    ▀▀█  
+  ██         
+   ██        
+    ▀█▄      </code>simplicity is a feature
+             </pre>
+
 - no systemd
 - no PAM
 - no polkit
@@ -27,3 +22,4 @@
 - libressl instead of openssl
 - muon instead of meson
 - netbsd-curses instead of ncurses
+- dtach/mtm instead of screen

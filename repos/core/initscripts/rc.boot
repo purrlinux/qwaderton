@@ -3,7 +3,7 @@
 PATH=/bin:/usr/bin:/sbin:/usr/sbin
 
 [ -f /etc/logo ] && cat /etc/logo
-echo "> Qwaderton Linux booting..."
+echo "> PurrLinux booting..."
 
 echo "> Mounting virtual filesystems..."
 mountpoint -q /proc    || mount -t proc proc /proc -o nosuid,noexec,nodev

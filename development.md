@@ -1,6 +1,6 @@
 # Development
 
-Qwaderton Linux is built around the idea that software should be free, humane, and simple. Contributions should follow these principles.
+PurrLinux is built around the idea that software should be free, humane, and simple. Contributions should follow these principles.
 
 ## Guidelines
 

@@ -1,33 +1,33 @@
 # You Might Ask
 
-* What is Qwaderton Linux?
+* What is PurrLinux?
 > A small special interest distribution
 
-* Why does Qwaderton Linux exist?
+* Why does PurrLinux exist?
 > I made too many changes in my alicelinux repo so it was easier to make my own distro
 
-* Who is Qwaderton Linux for?
+* Who is PurrLinux for?
 > Not for you probably
 
-* What makes Qwaderton Linux different?
+* What makes PurrLinux different?
 > It does not abstract package management
 
-* Is Qwaderton Linux based on Alpine Linux?
+* Is PurrLinux based on Alpine Linux?
 > Never considered because I hare OpenRC
 
-* Does Qwaderton Linux use systemd?
-* What init system does Qwaderton Linux use?
+* Does PurrLinux use systemd?
+* What init system does PurrLinux use?
 > busybox runit
 
-* What package manager does Qwaderton Linux use?
+* What package manager does PurrLinux use?
 * How do I install additional packages?
 > amu, my rewrite of autils, 
 
 * What architectures are supported?
 > whatever you decide to build it on
 
-* Can I use Qwaderton Linux on bare metal?
-* Is Qwaderton Linux suitable for production servers?
+* Can I use PurrLinux on bare metal?
+* Is PurrLinux suitable for production servers?
 > I do not recommend
 
 * How can I contribute?
