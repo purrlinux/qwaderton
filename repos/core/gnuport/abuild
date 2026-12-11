@@ -1,0 +1,25 @@
+name=gnuport
+version=09122026
+release=2
+source="https://ftp.gnu.org/gnu/grep/grep-3.12.tar.xz::noextract
+	https://ftp.gnu.org/gnu/tar/tar-1.35.tar.xz::noextract
+	https://ftp.gnu.org/gnu/findutils/findutils-4.11.0.tar.xz::noextract
+	https://ftp.gnu.org/gnu/diffutils/diffutils-3.12.tar.xz::noextract"
+
+_cbuild() {
+	FORCE_UNSAFE_CONFIGURE=1 \
+	./configure --prefix=/var/lib/gnuport/usr
+	make $MAKEFLAGS       
+	make DESTDIR=$PKG install
+}
+
+build() {
+	tar -xf grep-3.12.tar.xz
+	tar -xf tar-1.35.tar.xz
+	tar -xf findutils-4.11.0.tar.xz
+	tar -xf diffutils-3.12.tar.xz
+	cd $SRC/grep-3.12 && _cbuild
+	cd $SRC/tar-1.35 && _cbuild
+	cd $SRC/findutils-4.11.0 && _cbuild
+	cd $SRC/diffutils-3.12 && _cbuild
+}
