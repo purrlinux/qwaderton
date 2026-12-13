@@ -1,5 +1,5 @@
 name=initscripts
-version=20261125
+version=20261211
 release=1
 source="rc.boot rc.shutdown rc.boot.local rc.shutdown.local rc.modules inittab"
 
