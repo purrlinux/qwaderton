@@ -1,6 +1,6 @@
 name=baselayout
-version=1
-release=2
+version=2
+release=1
 source="fstab
 	group
 	hostname

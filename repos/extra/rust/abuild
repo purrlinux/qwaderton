@@ -1,5 +1,5 @@
 name=rust
-version=1.100.0
+version=1.100.1
 
 ##cat src/stage0.txt
 export _date=2026-10-01
