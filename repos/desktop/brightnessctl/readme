@@ -1,0 +1,29 @@
+usage
+=====
+
+brightnessctl is built without udev rules, so normal users can't write
+to the brightness files in sysfs by default. To fix that, give the
+'video' group write access at boot by adding this to /etc/rc.boot.local:
+
+  for f in /sys/class/backlight/*/brightness /sys/class/leds/*/brightness; do
+  	[ -f "$f" ] || continue
+  	chgrp video "$f" && chmod g+w "$f"
+  done
+
+then add your user to the 'video' group (log in again afterwards):
+
+  addgroup <user> video
+
+optionally, set a default brightness at boot (also in /etc/rc.boot.local):
+
+  brightnessctl set 30%
+
+examples:
+
+  brightnessctl                 show current brightness
+  brightnessctl set 50%         set brightness to 50%
+  brightnessctl set 10%+        increase by 10%
+  brightnessctl set 10%-        decrease by 10%
+  brightnessctl -l              list available devices
+
+source: https://github.com/Hummer12007/brightnessctl

@@ -1,0 +1,4 @@
+description: POSIX capabilities library
+homepage: https://sites.google.com/site/fullycapable/
+license: GPL-2.0-only OR BSD-3-Clause
+maintainer: Atarwn Gard <atarwn@qwaderton.org>
