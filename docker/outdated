@@ -1,1 +1,0 @@
-newver() { gittags https://github.com/docker/cli; }

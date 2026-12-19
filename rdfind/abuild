@@ -1,0 +1,4 @@
+name=rdfind
+version=1.8.0
+release=1
+source="https://github.com/pauldreik/${name}/releases/download/releases%2F${version}/${name}-${version}.tar.gz"

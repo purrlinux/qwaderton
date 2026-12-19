@@ -1,4 +1,0 @@
-description: seccomp filter library
-homepage: https://github.com/seccomp/libseccomp
-license: LGPL-2.1-or-later
-maintainer: Atarwn Gard <atarwn@qwaderton.org>

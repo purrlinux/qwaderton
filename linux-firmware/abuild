@@ -1,0 +1,17 @@
+name=linux-firmware
+version=20261124
+release=1
+source="https://www.kernel.org/pub/linux/kernel/firmware/${name}-${version}.tar.xz
+	dedup-firmware.sh
+	copy-firmware.sh"
+
+build() {
+	cp $SRC/*-firmware.sh .
+	chmod +x *.sh
+
+	# If 'parallel' doesn't exist, set -j1 to 'MAKEFLAGS' so the Makefile
+	# won't complain of not having such command
+	command -v parallel >/dev/null || MAKEFLAGS="$MAKEFLAGS -j1"
+	make install
+	make dedup
+}

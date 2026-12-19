@@ -1,0 +1,17 @@
+name=dtach
+version=0.9
+release=1
+source="https://github.com/crigler/${name}/archive/v${version}/${name}-v${version}.tar.gz"
+
+build() {
+	./configure \
+		--prefix=/usr \
+		--sysconfdir=/etc \
+		--localstatedir=/var \
+		--libdir=/usr/lib \
+		--infodir=/usr/share/info \
+		--mandir=/usr/share/man \
+		$build_opt
+	make
+	install -Dm 755 dtach $PKG/usr/bin/dtach
+}

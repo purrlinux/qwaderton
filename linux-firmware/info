@@ -1,0 +1,4 @@
+description: Linux kernel firmware blobs
+homepage: https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git
+license: Proprietary
+maintainer: Emmett1 <me@emmett1.my>

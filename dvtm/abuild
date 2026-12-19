@@ -1,0 +1,4 @@
+name=dvtm
+version=0.15
+release=1
+source="https://www.brain-dump.org/projects/${name}/${name}-${version}.tar.gz"

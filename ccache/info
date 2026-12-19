@@ -1,0 +1,4 @@
+description: Compiler cache for C/C++
+homepage: https://ccache.dev/
+license: GPL-3.0-or-later
+maintainer: Emmett1 <me@emmett1.my>
