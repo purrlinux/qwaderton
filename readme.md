@@ -22,4 +22,4 @@
 - libressl instead of openssl
 - muon instead of meson
 - netbsd-curses instead of ncurses
-- dtach/mtm instead of screen
+- dtach/dvtm instead of screen
